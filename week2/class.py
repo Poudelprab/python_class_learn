@@ -8,3 +8,14 @@ class Colour:
 
 colour= Colour(255,123,53)
 colour.display()
+
+
+class world:
+   def __init__(self, text):
+      self.text=text
+
+      def capitalize(self):
+            print(self.text.upper())
+
+s = world("Hello World")
+s.capitalize()
