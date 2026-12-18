@@ -7,7 +7,7 @@ class Student(Person):
         self.student_id=student_id
 
     def greet(self):
-        print("Greetings from the student"+ self.name)
+        print("Greetings from the student"+ self.get_name)
 
 student1=Student("Alice", "123 Main St", 20, "S12345")
 student1.greet()

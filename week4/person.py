@@ -1,20 +1,21 @@
 class Person:
     def __init__(self, name, address, age):
-        self.name = name
+        self.__name = name
         self.address = address
         self.age = age
 
-    def describe(self):
-        return "Person({}, {},{})".format(self.name,self.age,self.address)
+    @property
+    def name(self):
+        return self.__name
+
+    @name.setter
+    def name(self, value):
+        self.__name = value
 
     def greet(self):
-        print("Greetings from the person"+ self.name)
+        print("Hi, " + self.name)
 
-person1= Person("Alice", "123 Main St", 30)
-print(person1.describe())
-person1.greet()
-
-
-
-
-    
+person = Person("Alice", "Queen Street", 23)
+person.greet()
+person.name = "Christine"
+person.greet()
